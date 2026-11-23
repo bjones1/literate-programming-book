@@ -1,7 +1,7 @@
 KBTU class notes
 ================
 
-Week 10 - Saturday, 2026-Nov-11
+Week 10 - Saturday, 2026-Nov-21
 -------------------------------
 
 1. Attendance is taken online during the first 10 minutes of each class session.

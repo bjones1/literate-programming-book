@@ -1,5 +1,28 @@
-MSU class notes
-===============
+What changes could improve this class?MSU class notes
+=====================================================
+
+Week 15
+-------
+
+### Monday, 2026-Nov-23
+
+1. [Homework](https://canvas.msstate.edu/courses/186065/assignments) - due next
+   week.
+   1. This week: final class projects begin. Undergrads: work with international
+      partners. Grad students: work on your project; submit your spec for review
+      by Thursday.
+   2. Use the latest project [assignment](project_2.md) and
+      [template](project_2_submission_template.md).
+2. Enable Capture when using the CodeChat Editor.
+3. Provide
+   [feedback](https://canvas.msstate.edu/courses/186065/external_tools/27783) on
+   this class.
+   1. What worked well in this class? Three thoughts.
+   2. What changes could improve this class? Three thoughts.
+4. Class projects details: see the
+   [video](https://mstate.sharepoint.com/:v:/r/sites/Course_xl_bj147_1260639-VW5u1zOdMq5kf/Shared%20Documents/General/Recordings/Lecture%20for%20CSDA%205101%20-%20Advanced%20Software%20Paradigms-20261121_120024UTC-Meeting%20Recording.mp4?d=wc7aadd6d5bc94cb78aec12f638247ad7\&csf=1\&web=1\&e=ES9CBg). Most projects will require only a draft submission on
+   **1-Dec**; the line number support and YAML support projects require a final
+   submission, due to their lower complexity.
 
 Week 13
 -------
