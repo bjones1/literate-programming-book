@@ -8,7 +8,7 @@ Week 10 - Saturday, 2026-Nov-21
    Mark yourself as present! <strong>Attendance requires participation.</strong>
 
 2. Project 2 is underway. Most projects will require only a draft submission on
-   **28-Nov**; the line number support and YAML support projects require a final
+   **1-Dec**; the line number support and YAML support projects require a final
    submission, due to their lower complexity.
 
 3. Use the latest project [assignment](project_2.md) and
@@ -159,7 +159,7 @@ Week 7: Saturday, 2026-Oct-24
    3. Add a fuzzer for [htmd](https://github.com/letmutex/htmd) based on
       round-trip stability/idempotency.
    4. Create a pulldown-cmark / htmd live demo: like the
-      CommonMark [demo](https://markdown.fastlylabs.com/), but allows HTML to
+      CommonMark [demo](https://markdown.fastlylabs.com/), but allows HTML to
       Markdown or Markdown to HTML. Use the Rust
       [Leptos framework](https://leptos.dev/),
       [client-side rendering](https://book.leptos.dev/getting_started/index.html).
@@ -319,7 +319,7 @@ Week 2: Saturday, 2026-Sep-19
 6. Question: "What if we just ask another LLM to answer these question and by
    using this script ask our initial LLM, what is the productivity of it?"
 7. [AI Efficiency Could Cost Us the Next Generation of Experts](https://spectrum.ieee.org/ai-engineer-skills)
-8. [OpenAI – Hugging Face Incident Technical Report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf)
+8. [OpenAI - Hugging Face Incident Technical Report](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf)
 9. Introduction to the CodeChat Editor. Become familiar with
    [CommonMark](https://commonmark.org/help/), which is used by the CodeChat
    Editor to format comments. The CodeChat Editor also supports many

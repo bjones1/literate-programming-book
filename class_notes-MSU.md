@@ -1,7 +1,7 @@
-What changes could improve this class?MSU class notes
-=====================================================
+MSU class notes
+===============
 
-Week 15
+Week 14
 -------
 
 ### Monday, 2026-Nov-23
@@ -20,9 +20,10 @@ Week 15
    1. What worked well in this class? Three thoughts.
    2. What changes could improve this class? Three thoughts.
 4. Class projects details: see the
-   [video](https://mstate.sharepoint.com/:v:/r/sites/Course_xl_bj147_1260639-VW5u1zOdMq5kf/Shared%20Documents/General/Recordings/Lecture%20for%20CSDA%205101%20-%20Advanced%20Software%20Paradigms-20261121_120024UTC-Meeting%20Recording.mp4?d=wc7aadd6d5bc94cb78aec12f638247ad7\&csf=1\&web=1\&e=ES9CBg). Most projects will require only a draft submission on
-   **1-Dec**; the line number support and YAML support projects require a final
-   submission, due to their lower complexity.
+   [video](https://mstate.sharepoint.com/:v:/r/sites/Course_xl_bj147_1260639-VW5u1zOdMq5kf/Shared%20Documents/General/Recordings/Lecture%20for%20CSDA%205101%20-%20Advanced%20Software%20Paradigms-20261121_120024UTC-Meeting%20Recording.mp4?d=wc7aadd6d5bc94cb78aec12f638247ad7\&csf=1\&web=1\&e=ES9CBg).
+   Most projects will require only a draft submission on **1-Dec**; the line
+   number support and YAML support projects require a final submission, due to
+   their lower complexity.
 
 Week 13
 -------
