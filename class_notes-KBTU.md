@@ -8,7 +8,7 @@ Week 10 - Saturday, 2026-Nov-21
    Mark yourself as present! <strong>Attendance requires participation.</strong>
 
 2. Project 2 is underway. Most projects will require only a draft submission on
-   **1-Dec**; the line number support and YAML support projects require a final
+   **2-Dec**; the line number support and YAML support projects require a final
    submission, due to their lower complexity.
 
 3. Use the latest project [assignment](project_2.md) and
@@ -158,10 +158,9 @@ Week 7: Saturday, 2026-Oct-24
       [my repo](https://github.com/bjones1/htmd), not upstream).
    3. Add a fuzzer for [htmd](https://github.com/letmutex/htmd) based on
       round-trip stability/idempotency.
-   4. Create a pulldown-cmark / htmd live demo: like the
-      CommonMark [demo](https://markdown.fastlylabs.com/), but allows HTML to
-      Markdown or Markdown to HTML. Use the Rust
-      [Leptos framework](https://leptos.dev/),
+   4. Create a pulldown-cmark / htmd live demo: like the CommonMark
+      [demo](https://markdown.fastlylabs.com/), but allows HTML to Markdown or
+      Markdown to HTML. Use the Rust [Leptos framework](https://leptos.dev/),
       [client-side rendering](https://book.leptos.dev/getting_started/index.html).
    5. [dprint-plugin-markdown](https://github.com/dprint/dprint-plugin-markdown)
       (fork [my repo](https://github.com/bjones1/dprint-plugin-markdown.git),

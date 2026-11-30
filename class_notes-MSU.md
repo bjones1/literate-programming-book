@@ -1,6 +1,22 @@
 MSU class notes
 ===============
 
+Week 15
+-------
+
+### Monday, 2026-Nov-30
+
+1. [Homework](https://canvas.msstate.edu/courses/186065/assignments) - due tomorrow.
+   1. This week: final class projects begin. Undergrads: work with international
+      partners. Grad students: work on your project; submit your spec for review
+      by Thursday.
+   2. Use the latest project [assignment](project_2.md) and
+      [template](project_2_submission_template.md).
+2. Enable Capture when using the CodeChat Editor.
+3. Articles
+   1. [Systems Thinking Is Vital in the Age of AI](https://spectrum.ieee.org/systems-thinking-vital-in-ai)
+   2. [V model of software development](https://en.wikipedia.org/wiki/V-model_(software_development))
+
 Week 14
 -------
 
@@ -56,6 +72,8 @@ Week 13
    CodeChat Editor
    [cache spec](https://github.com/bjones1/CodeChat_Editor/blob/main/server/src/processing/cache-spec.md).
 6. Discussion: lessons learned from spec development.
+
+<h3 data-gather="cc-ubfiDaiyqz" id="cc-8YJgP9KXLd">Testing</h3>
 
 Project list:
 
