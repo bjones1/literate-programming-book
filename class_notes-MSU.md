@@ -6,7 +6,8 @@ Week 15
 
 ### Monday, 2026-Nov-30
 
-1. [Homework](https://canvas.msstate.edu/courses/186065/assignments) - due tomorrow.
+1. [Homework](https://canvas.msstate.edu/courses/186065/assignments) - due
+   tomorrow.
    1. This week: final class projects begin. Undergrads: work with international
       partners. Grad students: work on your project; submit your spec for review
       by Thursday.

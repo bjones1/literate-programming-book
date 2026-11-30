@@ -4,8 +4,8 @@ KBTU class notes
 Week 10 - Saturday, 2026-Nov-21
 -------------------------------
 
-1. Attendance is taken online during the first 10 minutes of each class session.
-   Mark yourself as present! <strong>Attendance requires participation.</strong>
+1. Attendance is taken during team meetings. Attending a team meeting gives you
+   credit for all class meetings this week.
 
 2. Project 2 is underway. Most projects will require only a draft submission on
    **2-Dec**; the line number support and YAML support projects require a final
@@ -33,12 +33,16 @@ Week 10 - Saturday, 2026-Nov-21
       issues.
    2. Claude worked on fixing intermittent failures, but chose longer delays
       versus fewer tests in parallel.
+7. Articles
+
+   1. [Systems Thinking Is Vital in the Age of AI](https://spectrum.ieee.org/systems-thinking-vital-in-ai)
+   2. [V model of software development](https://en.wikipedia.org/wiki/V-model_(software_development))
 
 Week 9 - Saturday, 2026-Nov-14
 ------------------------------
 
-1. Attendance is taken online during the first 10 minutes of each class session.
-   Mark yourself as present! <strong>Attendance requires participation.</strong>
+1. Attendance is taken during team meetings. Attending a team meeting gives you
+   credit for all class meetings this week
 2. Project 2 begins after project 1 is submitted. Projects will be assigned
    early next week. Teams remain the same, except that US grad students work on
    their own project.
