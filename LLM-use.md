@@ -42,7 +42,7 @@ Additional resources:
 LLM use
 -------
 
-### Setup
+<h3 id="cc-7ipR0Ogk0G">Setup</h3>
 
 1. Provide context for LLMs: Avoid browser-based chat interfaces for software
    development. Instead, use an IDE plugin, or the desktop/CLI app run from your
@@ -133,8 +133,10 @@ Be careful what information you disclose or provide to LLMs:
    process untrusted content (web pages, issues, emails); see
    [Simon Willison: The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
 
-Git
----
+Libraries and tools
+-------------------
+
+### Git
 
 1. Refer to files by their git state: "Review the changed/staged files."
 2. Refer to changes across multiple files: "Implement the staged changes to the
@@ -154,11 +156,26 @@ Git
 7. If a series of LLM interactions produces a large number of changes, ask the
    LLM to split the changes into a series of commits.
 
+<h3 id="cc-1VMjRgy6lh">Tools</h3>
+
+1. Use modern tooling to improve results: ensure your project employs a good
+   package and dependency manager, linter, formatter, and test framework.
+   Include instructions for running these tools in `AGENTS.md`.
+2. Prefer implementing in languages where the compiler can provide additional
+   checking: for example, prefer TypeScript over JavaScript.
+3. Select libraries and include these selections in your specification so the
+   LLM uses proven libraries instead of reinventing the wheel.
+4. Include a requirement for the LLM to develop a continuous integration and
+   continuous delivery flow so that your applicate is tested on each pull
+   request across all supported platforms.
+5. Where appropriate, ensure that release build settings are deliberately and
+   carefully selected separately from development build settings.
+
 Testing
 -------
 
 1. Create tables that describe the input and expected output to define a series
-   of test cases.
+   of test cases. Keep these separate from the sepecification documents.
 2. Think carefully when creating test cases; this is an important form of
    design. What valid input could cause the implementation to produce incorrect
    output?

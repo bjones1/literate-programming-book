@@ -58,7 +58,7 @@ Submit the following via additional commits to the pull request you created for
 the draft submission. Each team member must author at least one of these
 additional commits from their own GitHub account.
 
-1. (30 points) Changes to the additional section added to the existing
+1. (25 points) Changes to the additional section added to the existing
    specification, or to your newly-created specification, detailing the
    finalized strategy for your team's assigned project. Your team's changes
    should incorporate instructor feedback from your draft submission pull
@@ -67,7 +67,7 @@ additional commits from their own GitHub account.
    significant changes, since these produce an overspecified result and limit
    your understanding of the problem.
 
-2. (30 points) An implementation of this section of the specification using an
+2. (40 points) An implementation of this section of the specification using an
    LLM, followed by repeated reviews of the implementation until the LLM
    produces trivial or contradictory findings.
 
@@ -78,7 +78,7 @@ additional commits from their own GitHub account.
    1. (5 points) A brief, one sentence summary of each person's contributions to
       the team's pull request.
 
-   2. (15 points) Create two
+   2. (10 points) Create two
       [tables](https://github.github.com/gfm/#tables-extension-) which provide
       the review round, number of findings, and a 1-sentence summary of major
       changes in each round of your review. One table covers specification

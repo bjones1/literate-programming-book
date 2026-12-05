@@ -1,6 +1,51 @@
 KBTU class notes
 ================
 
+Week 12 - Saturday, 2026-Dec-05
+-------------------------------
+
+1. Attendance is taken online during the first 10 minutes of each class session.
+   Mark yourself as present! <strong>Attendance requires participation.</strong>
+2. Grades posted for project 2 final submission.
+3. Questions? Message me on Teams / meet on Teams.
+4. Final project defense
+   1. Written defense: following the <xref ref="cc-AfwtTvVbWo"></xref>, identify
+      your two most consequential design decisions made in response to LLM
+      review. Explain the importance of each decision, how it affected the
+      resulting design, and why you chose this approach instead of possible
+      alternatives. Due **18-Dec**. Individual assignment. Submit to
+      [https://github.com/bjones1/literate-programming-github-2026](https://github.com/bjones1/literate-programming-github-2026);
+      PR title must be `(name) - written defense`.
+   2. Oral defense/presentation: be ready to respond to questions about your
+      written defense and any aspect of both projects you worked on. Focus
+      primarily on why: be able to explain why this portion of the specification
+      was included in the document. Presentations begin 19-Dec. Two slides, two
+      minutes, followed by rapid questions. Individual presentations.
+5. Articles
+   1. [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+   2. [Why a Computer Scientist Thinks Superintelligence Won’t Happen](https://spectrum.ieee.org/ai-superintelligence-debate)
+   3. [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement)
+6. Design notes (see <xref ref="cc--AgC5ADOps"></xref>)
+   1. <xref ref="cc-7ipR0Ogk0G"></xref>
+   2. <xref ref="cc-1VMjRgy6lh"></xref>
+   3. Important of tests
+   4. [V model of software development](https://en.wikipedia.org/wiki/V-model_(software_development))
+
+Week 11 - Saturday, 2026-Nov-28
+-------------------------------
+
+1. Attendance is taken during team meetings. Attending a team meeting gives you
+   credit for all class meetings this week.
+2. Project 2 is underway. Most projects will require only a draft submission on
+   **2-Dec**; the line number support and YAML support projects require a final
+   submission, due to their lower complexity.
+3. Use the latest project [assignment](project_2.md) and
+   [template](project_2_submission_template.md).
+4. Questions? Message me on Teams / meet on Teams.
+5. Articles
+   1. [Systems Thinking Is Vital in the Age of AI](https://spectrum.ieee.org/systems-thinking-vital-in-ai)
+   2. [V model of software development](https://en.wikipedia.org/wiki/V-model_(software_development))
+
 Week 10 - Saturday, 2026-Nov-21
 -------------------------------
 
@@ -33,10 +78,6 @@ Week 10 - Saturday, 2026-Nov-21
       issues.
    2. Claude worked on fixing intermittent failures, but chose longer delays
       versus fewer tests in parallel.
-7. Articles
-
-   1. [Systems Thinking Is Vital in the Age of AI](https://spectrum.ieee.org/systems-thinking-vital-in-ai)
-   2. [V model of software development](https://en.wikipedia.org/wiki/V-model_(software_development))
 
 Week 9 - Saturday, 2026-Nov-14
 ------------------------------
