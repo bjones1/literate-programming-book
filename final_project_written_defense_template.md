@@ -10,7 +10,7 @@ Design decision 1
 
 * [Pull request](https://github.com/link-to-pull-request)
 
-* File: `specification-file-name.md`
+* File: `optional_path/specification-file-name.md`
 
 * Line number(s) in the modified file: (line numbers)
 

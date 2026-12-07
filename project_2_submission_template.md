@@ -1,5 +1,5 @@
-pProject 2 submission
-=====================
+Project 2 submission
+====================
 
 Team name: (team name)
 

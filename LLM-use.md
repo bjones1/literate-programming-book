@@ -8,49 +8,21 @@ approach, re-read the specification, and find creative solutions. The
 specification is the LLM's primary input; a well-written specification is the
 foundation for a good implementation.
 
-Specification design
---------------------
-
-1. Record your ideas in a specification or set of design requirements, formatted
-   in Markdown.
-2. Be concise; use only the minimum of prose needed to fully define the desired
-   behavior.
-3. When composing the specification, consider: What is the purpose of this code?
-   How can it best be expressed or explained?
-4. Use pseudocode, block diagrams, flowcharts, truth tables, etc. to visually
-   capture your idea. See guidelines on [diagrams](#cc-M8IRskMnku) and on
-   [equations and tables](#cc-zoUcUJXRmm).
-5. Write down the expected inputs, expected outputs, and record an approach to
-   produce the desired outputs from the provided inputs.
-6. Anticipate any corner cases or problems your approach must correctly handle.
-7. Include hyperlinks to relevant specifications, API documentation, etc. This
-   improves LLM reasoning and context.
-8. If the code becomes long or complex, re-consider your approach: would
-   dropping features or relaxing constraints help simplify the resulting
-   implementation?
-9. Define data structures as part of the design. For example, the CodeChat
-   Editor's
-   [cache design](https://github.com/bjones1/CodeChat_Editor/blob/main/server/src/processing/cache.rs)
-   is heavily structured by this approach.
-10. Where possible, avoid OS-specific and language-specific details in a
-    specification. When necessary, place these in an implementation section.
-
-Additional resources:
-
-* [A practical guide to writing technical specs](https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/).
+Use the [spec template](spec_template.md) to create your specification; follow
+the principles below to improve and implement it using an LLM.
 
 LLM use
 -------
 
 <h3 id="cc-7ipR0Ogk0G">Setup</h3>
 
-1. Provide context for LLMs: Avoid browser-based chat interfaces for software
+1. Provide context for LLMs; avoid browser-based chat interfaces for software
    development. Instead, use an IDE plugin, or the desktop/CLI app run from your
    project's root folder, so the LLM can see all project files, compile and run
    tests, etc.
-2. <a id="cc-Rk4wTz8NqB"></a>Install the relevant compiler and tools. LLMs need
-   to run tests, throwaway probes, etc. Use a short prompt: "Verify that you can
-   build the project in the current git repo and run its tests."
+2. Install the relevant compiler and tools. LLMs need to run tests, throwaway
+   probes, etc. Use a short prompt: "Verify that you can build the project in
+   the current git repo and run its tests."
 3. Use a paid, high-quality model at high effort levels when possible. The
    quality difference between low-quality and high-quality models is large and
    directly impacts review and implementation quality.
@@ -58,42 +30,41 @@ LLM use
    guidelines. For an example, see the CodeChat Editor's
    [`AGENTS.md`](https://github.com/bjones1/CodeChat_Editor/blob/main/AGENTS.md).
 
-### Prompting
+<h3 id="cc-Eulg3z82r1">Prompting</h3>
 
-1. Keep prompts short: "Review this specification to review.md" or "Implement
-   this specification; write comments to review.md." Complexity belongs in the
-   specification, not the prompt. See also
-   [Iterative review item 4](#cc-jaEUDjWPbS).
-2. <a id="cc-Eulg3z82r1"></a> Start a new session for each review or
-   implementation; long conversations reduce reproducibility (see
-   [Iterative implementation item 2](#cc-0VeK0e9v8J)) and cause
-   [context rot](https://www.trychroma.com/research/context-rot). Short
+1. Keep prompts short: "Review this specification; append the review to
+   review.md" or "Implement this specification; append comments to review.md."
+   Complexity belongs in the specification, not the prompt. See also
+   <xref ref="cc-jaEUDjWPbS"></xref> item 4.
+2. Start a new session for each review or implementation; long conversations
+   reduce reproducibility (see <xref ref="cc-0VeK0e9v8J"></xref> item 3) and
+   cause [context rot](https://www.trychroma.com/research/context-rot). Short
    follow-ups to that work, such as questions about the code or a request to
    commit it, can stay in the same session.
 3. Verify APIs, links, and citations suggested by the LLM to avoid hallucinated
    references.
 
-### Iterative review
+<h3 id="cc-jaEUDjWPbS">Iterative review</h3>
 
 1. Repeatedly review your specification using an LLM until reviews produce
    trivial or contradictory items. After each review, revise the specification
-   manually. Per [Prompting item 2](#cc-Eulg3z82r1), always begin a new session
-   with each review.
+   manually. Per <xref ref="cc-Eulg3z82r1"></xref> item 2, always begin a new
+   session with each review.
 
-2. Avoid large LLM edits; in general, allowing LLMs to perform significant
-   revisions produces a bloated, overspecified result. Review and manually edit
-   any LLM-based edits to your specification.
+2. Avoid large LLM edits of the spec; in general, allowing LLMs to perform
+   significant revisions produces a bloated, overspecified result. Review and
+   manually edit any LLM-based edits to your specification.
 
 3. Ask the LLM to focus on short sections of a specification when reviewing or
-   implementing: "Review the section titled 'Task lists' of spec.md to
-   review.md."
+   implementing: "Review the section titled 'Task lists' of spec.md; append the
+   review to review.md."
 
-4. <a id="cc-jaEUDjWPbS"></a>To keep track of which issues you've resolved in
-   the long list of issues produced by the LLM, either:
+4. To keep track of which issues you've resolved in the long list of issues
+   produced by the LLM, either:
 
    1. Instruct the LLM to place the resulting review in a Markdown-formatted
-      file named (for example) `review.md`; add this to `.gitignore`, so the LLM
-      doesn't later consider this part of the files to process.
+      file named (for example) `review.md`; add this to `.gitignore`, to
+      discourage the LLM from considering this part of the files to process.
    2. Take the text of an LLM review and copy it. Create a new, empty file
       called `review.md` outside your project, open it in the CodeChat Editor,
       then paste the review into the CodeChat Editor Client (the rendered,
@@ -102,25 +73,39 @@ LLM use
    As you address each point in the review, delete it or format it using
    strikethrough to keep track of which issues remain.
 
-### Iterative implementation
+<h3 id="cc-0VeK0e9v8J">Iterative implementation</h3>
 
-1. After an LLM implementation, repeatedly ask the LLM to review its work,
-   starting a new session with each repetition, until reviews produce trivial or
+1. Before implementing, prompt the LLM to write an implementation plan and ask
+   clarifying questions if necessary. This exposes ambiguity and the parts of
+   the spec that would produce large amounts of code. Review and edit the plan
+   before asking the LLM to implement it. If the plan (or later, the code)
+   becomes long or complex, re-consider your approach: would dropping features
+   or relaxing constraints help simplify the resulting implementation?
+2. After an LLM implementation, repeatedly ask the LLM to review its work,
+   starting a new session with each repetition (see
+   <xref ref="cc-Eulg3z82r1"></xref> item 2), until reviews produce trivial or
    contradictory items. Study the issues raised to see if the spec needs
    revision, or if these issues are relevant only to the implementation.
-
-2. <a id="cc-0VeK0e9v8J"></a>If an implementation is unsatisfactory, or you made
-   large changes to the spec that produced a code mess, simply throw away the
-   code and have the LLM regenerate it from your spec.
-
-3. Ask the LLM about portions of the code that you don't understand. Make sure
+3. If an implementation is unsatisfactory, or you made large changes to the spec
+   that produced a code mess, simply throw away the code and have the LLM
+   regenerate it from your spec.
+4. Ask the LLM about portions of the code that you don't understand. Make sure
    the overall flow of what the LLM implemented makes sense.
-
-4. Update the approach in your spec as you learn what works (and doesn't work)
+5. Update the approach in your spec as you learn what works (and doesn't work)
    through the implementation process.
+6. Document, in the code or spec, any code that took significant development or
+   debugging time, or that is difficult to understand.
 
-5. Explain any code that took significant development or debugging time, or that
-   is difficult to understand.
+Testing
+-------
+
+1. Verify that the LLM implements the test cases you defined (see the
+   [spec template](spec-template.md)'s Verification and testing section) and
+   runs all existing tests before reporting completion (see
+   <xref ref="cc-7ipR0Ogk0G"></xref> item 2).
+2. Ensure that the LLM didn't weaken, skip, or rewrite tests to make them pass.
+   Run the tests yourself after the LLM reports success; LLMs sometimes claim
+   tests pass without running them, or after running only some of them.
 
 Security
 --------
@@ -133,8 +118,8 @@ Be careful what information you disclose or provide to LLMs:
    process untrusted content (web pages, issues, emails); see
    [Simon Willison: The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
 
-Libraries and tools
--------------------
+Tooling and environment
+-----------------------
 
 ### Git
 
@@ -156,39 +141,28 @@ Libraries and tools
 7. If a series of LLM interactions produces a large number of changes, ask the
    LLM to split the changes into a series of commits.
 
-<h3 id="cc-1VMjRgy6lh">Tools</h3>
+<h3 id="cc-1VMjRgy6lh">Build and language tooling</h3>
 
 1. Use modern tooling to improve results: ensure your project employs a good
-   package and dependency manager, linter, formatter, and test framework.
-   Include instructions for running these tools in `AGENTS.md`.
+   package and dependency manager, linter, formatter, automated dependency
+   security auditor, and test framework. Include instructions for running these
+   tools in `AGENTS.md`. See also <xref ref="cc-H_K6Uqmh9h"></xref> item 1.
+   These tools provide rapid, deterministic, zero-token results while also
+   improving the LLM's resulting code quality.
 2. Prefer implementing in languages where the compiler can provide additional
-   checking: for example, prefer TypeScript over JavaScript.
+   checking: for example, prefer TypeScript over JavaScript. These checks
+   improve the LLM's ability to write code.
 3. Select libraries and include these selections in your specification so the
    LLM uses proven libraries instead of reinventing the wheel.
 4. Include a requirement for the LLM to develop a continuous integration and
-   continuous delivery flow so that your applicate is tested on each pull
+   continuous delivery flow so that your application is tested on each pull
    request across all supported platforms.
 5. Where appropriate, ensure that release build settings are deliberately and
    carefully selected separately from development build settings.
 
-Testing
--------
-
-1. Create tables that describe the input and expected output to define a series
-   of test cases. Keep these separate from the sepecification documents.
-2. Think carefully when creating test cases; this is an important form of
-   design. What valid input could cause the implementation to produce incorrect
-   output?
-3. Verify that when the LLM implements a specification, it also implements tests
-   defined in the spec; verify that it runs existing tests before completing an
-   implementation (see [Setup item 2](#cc-Rk4wTz8NqB)).
-4. Ensure that the LLM didn't weaken, skip, or rewrite tests to make them pass.
-   Run the tests yourself after the LLM reports success; LLMs sometimes claim
-   tests pass without running them, or after running only some of them.
-
-[CodeChat Editor](https://github.com/bjones1/CodeChat_Editor#welcome-to-the-codechat-editor)
-guidelines
---------------------------------------------------------------------------------------------
+<h3 id="cc-M8IRskMnku">
+  <a href="https://github.com/bjones1/CodeChat_Editor#welcome-to-the-codechat-editor">CodeChat Editor</a> guidelines
+</h3>
 
 1. Employ CodeChat Editor project features:
    1. Create a project by placing a `toc.md` at the root of the project.
@@ -205,49 +179,45 @@ guidelines
       [CodeChat Editor user guide, Gathering fragments section](https://github.com/bjones1/CodeChat_Editor/blob/main/README.md#gathering-fragments);
       this is best viewed in the CodeChat Editor, where cross-references and
       gather elements render.
-2. Place long specification documents in a separate file beside the related code
-   file, rather than in the code files. See
-   [`cache-spec.md`](https://github.com/bjones1/CodeChat_Editor/blob/main/server/src/processing/cache-spec.md)
-   and
-   [`cache.rs`](https://github.com/bjones1/CodeChat_Editor/blob/main/server/src/processing/cache.rs).
-3. <a id="cc-M8IRskMnku"></a>Use diagrams, flowcharts, state machines, etc. as
-   necessary to explain your design. The CodeChat Editor supports Mermaid and
-   Graphviz diagrams natively; PlantUML diagrams are easy to paste in;
-   [draw.io](https://draw.io/) diagrams can be included as images. See the
-   [CodeChat Editor user guide, Diagrams section](https://github.com/bjones1/CodeChat_Editor/blob/main/README.md#diagrams).
-4. <a id="cc-zoUcUJXRmm"></a>Use
-   [equations](https://github.com/bjones1/CodeChat_Editor/blob/main/README.md#mathematics)
-   and
-   [tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
-   where appropriate to specify a design.
-5. Use headings to appropriately organize the contents. Near the top of the
-   file, include a single level-1 heading, providing the title of the file; per
-   MDN HTML recommendations, there should be
-   [only one level-1 heading](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements#avoid_using_multiple_h1_elements_on_one_page).
-   For source files, include the file name at the beginning of the title, in a
-   monospaced font. Following the title, include additional heading levels;
-   [don't skip levels](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements#navigation),
-   e.g., by placing a level-3 heading immediately following a level-1 heading.
-   Use headings to provide a natural outline of your program.
+2. Follow the
+   [style guide](https://github.com/bjones1/CodeChat_Editor/blob/main/docs/style_guide.cpp)
+   when formatting source files.
 
-Editor configuration
---------------------
+<h3 id="cc-H_K6Uqmh9h">Editor configuration</h3>
 
-Properly configuring the text editor used with the CodeChat Editor significantly
-improves the authoring process. Recommended settings:
+Properly configuring the IDE or text editor significantly improves the authoring
+process and smooths integration with the CodeChat Editor. Recommended settings:
 
-1. Enable word wrap:
-   [VS Code](https://code.visualstudio.com/docs/editing/codebasics#_how-do-i-turn-on-word-wrap)
-2. Use spaces, not tabs, for indentation:
-   [VS Code](https://code.visualstudio.com/docs/editing/codebasics#_indentation)
-3. Enable auto-save:
-   [VS Code](https://code.visualstudio.com/docs/editing/codebasics#_save-auto-save)
-4. Enable auto-reload (enabled by default in VS Code)
-5. On save, remove trailing whitespace:
+1. Ensure your IDE integrates with your language(s), linter, and formatter. This
+   gives real-time warnings and errors and lets you refactor, rename, and
+   navigate names across the source tree. See <xref ref="cc-1VMjRgy6lh"></xref>
+   item 1.
+2. Enable word wrap:
+   [VS Code](https://code.visualstudio.com/docs/editing/codebasics#_how-do-i-turn-on-word-wrap).
+3. Use spaces, not tabs, for indentation:
+   [VS Code](https://code.visualstudio.com/docs/editing/codebasics#_indentation).
+4. Enable auto-save:
+   [VS Code](https://code.visualstudio.com/docs/editing/codebasics#_save-auto-save).
+5. Enable auto-reload (enabled by default in VS Code).
+6. On save, remove trailing whitespace:
    [VS Code](https://stackoverflow.com/a/53663494/16038919). Note that two
    trailing spaces indicate a hard line break in Markdown, which
    trailing-whitespace removal would delete. Always write hard line breaks in
    Markdown as `<br>`.
-6. Use a spell checker:
-   [VS Code](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
-7. On a big monitor, place your IDE side by side with the CodeChat Editor.
+7. Use a spell checker:
+   [VS Code](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker).
+8. On a big monitor, place your IDE side by side with the CodeChat Editor.
+
+<h2 id="cc-2QKciT_cMY">Bibliography</h2>
+
+1. [A practical guide to writing technical specs](https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/)
+2. [What Is Spec-Driven Development? A Complete Guide](https://www.augmentcode.com/guides/what-is-spec-driven-development)
+3. [Spec-Driven Development: A Spec-First Approach to AI-Native Engineering](https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/)
+
+Open questions
+--------------
+
+Need to tell people that specs should be broken into tasks then fed to an LLM.
+Need rules to determine how/when to do this. Ideally, create a work ticket/issue
+which tells an LLM what context it needs, what to write, and what tests should
+pass as a result.
