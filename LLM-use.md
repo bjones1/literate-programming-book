@@ -11,6 +11,11 @@ foundation for a good implementation.
 Use the [spec template](spec_template.md) to create your specification; follow
 the principles below to improve and implement it using an LLM.
 
+<em>View this with the
+[CodeChat Editor](https://github.com/bjones1/CodeChat_Editor/blob/main/README.md)
+to render cross-references. For example, "see <xref ref="cc-jaEUDjWPbS"></xref>
+item 4" renders as "see [Iterative review](#cc-jaEUDjWPbS) item 4."</em>
+
 LLM use
 -------
 
