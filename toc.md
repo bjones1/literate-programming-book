@@ -1,7 +1,6 @@
 1. Week 0: [Introduction](README.md)
    1. Class notes: [MSU](class_notes-MSU.md), [KBTU](class_notes-KBTU.md)
-   2. Introduction slides:
-      [MSU](course_materials/course_introduction-MSU.pptx),
+   2. Introduction slides: [MSU](course_materials/course_introduction-MSU.pptx),
       [KBTU](course_materials/course_introduction-KBTU.pptx)
    3. Syllabus:
       [MSU](course_materials/Syllabus-ECE_4793-6793_and_CSE_4353-6353-2026_Fall-Applications_of_Literate_Programming_in_Software_Development.pdf),
@@ -39,11 +38,12 @@
 9. Week 9: implementation for project 1.
 10. Week 10: finalize project 1.
 11. Week 11-15: final project.
-12. Misc
+12. <xref ref="cc-0Rmb4CE_kG"></xref>
+13. Misc
     1. [Table of contents](toc.md)
     2. [License](LICENSE.md)
     3. [Ignores](.gitignore)
-13. Tools
+14. Tools
     1. [Specification](chat_grader.md)
     2. [Grading tools README](grader/README.md)
     3. Git homework grader
@@ -52,7 +52,9 @@
     4. Teams chat downloader
        1. [teams\_export.py](grader/grader/teams_export.py)
        2. [test\_teams\_export.py](grader/tests/test_teams_export.py)
-       3. Capture token setup guide [MSU](course_materials/capture-token-setup-guide-MSU.html), [KBTU](course_materials/capture-token-setup-guide-KBTU.html)
+       3. Capture token setup guide
+          [MSU](course_materials/capture-token-setup-guide-MSU.html),
+          [KBTU](course_materials/capture-token-setup-guide-KBTU.html)
     5. Packaging and checks
        1. [\_\_init\_\_.py](grader/grader/__init__.py)
        2. [pyproject.toml](grader/pyproject.toml)

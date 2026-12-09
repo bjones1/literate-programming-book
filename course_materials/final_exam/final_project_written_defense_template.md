@@ -22,10 +22,9 @@ Design decision 1
 
 Summary: (a one-line summary of the design decision)
 
-Analysis: (Two paragraphs maximum. Explain the importance of each decision, how
+Analysis: (Two paragraphs maximum. Explain the importance of this decision, how
 it affected the resulting design, and why you chose this approach instead of
-possible alternatives. You may optionally
-include one image/diagram.)
+possible alternatives. You may optionally include one image/diagram.)
 
 Design decision 2
 -----------------

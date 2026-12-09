@@ -8,19 +8,7 @@ Week 12 - Saturday, 2026-Dec-05
    Mark yourself as present! <strong>Attendance requires participation.</strong>
 2. Grades posted for project 2 final submission.
 3. Questions? Message me on Teams / meet on Teams.
-4. Final project defense
-   1. Written defense: following the <xref ref="cc-AfwtTvVbWo"></xref>, identify
-      your two most consequential design decisions made in response to LLM
-      review. Explain the importance of each decision, how it affected the
-      resulting design, and why you chose this approach instead of possible
-      alternatives. Due **18-Dec**. Individual assignment. Submit to
-      [https://github.com/bjones1/literate-programming-github-2026](https://github.com/bjones1/literate-programming-github-2026);
-      PR title must be `(name) - written defense`.
-   2. Oral defense/presentation: be ready to respond to questions about your
-      written defense and any aspect of both projects you worked on. Focus
-      primarily on why: be able to explain why this portion of the specification
-      was included in the document. Presentations begin 19-Dec. Two slides, two
-      minutes, followed by rapid questions. Individual presentations.
+4. <xref ref="cc-0Rmb4CE_kG"></xref>
 5. Articles
    1. [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
    2. [Why a Computer Scientist Thinks Superintelligence Won’t Happen](https://spectrum.ieee.org/ai-superintelligence-debate)
