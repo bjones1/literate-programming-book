@@ -38,11 +38,11 @@ LLM use
 <h3 id="cc-Eulg3z82r1">Prompting</h3>
 
 1. Keep prompts short: "Review this specification; append the review to
-   review.md" or "Implement this specification; append comments to review.md."
+   review.md", "Write an implementation plan for this specification to plan.md" or "Implement plan.md; append comments to review.md."
    Complexity belongs in the specification, not the prompt. See also
    <xref ref="cc-jaEUDjWPbS"></xref> item 4.
 2. Start a new session for each review or implementation; long conversations
-   reduce reproducibility (see <xref ref="cc-0VeK0e9v8J"></xref> item 3) and
+   reduce reproducibility (see <xref ref="cc-0VeK0e9v8J"></xref> item 4) and
    cause [context rot](https://www.trychroma.com/research/context-rot). Short
    follow-ups to that work, such as questions about the code or a request to
    commit it, can stay in the same session.
@@ -69,7 +69,7 @@ LLM use
 
    1. Instruct the LLM to place the resulting review in a Markdown-formatted
       file named (for example) `review.md`; add this to `.gitignore`, to
-      discourage the LLM from considering this part of the files to process.
+      discourage the LLM from considering it part of the files to process.
    2. Take the text of an LLM review and copy it. Create a new, empty file
       called `review.md` outside your project, open it in the CodeChat Editor,
       then paste the review into the CodeChat Editor Client (the rendered,
@@ -84,28 +84,30 @@ LLM use
    clarifying questions if necessary. This exposes ambiguity and the parts of
    the spec that would produce large amounts of code. Review and edit the plan
    before asking the LLM to implement it. If the plan (or later, the code)
-   becomes long or complex, re-consider your approach: would dropping features
+   becomes long or complex, reconsider your approach: would dropping features
    or relaxing constraints help simplify the resulting implementation?
-2. After an LLM implementation, repeatedly ask the LLM to review its work,
-   starting a new session with each repetition (see
-   <xref ref="cc-Eulg3z82r1"></xref> item 2), until reviews produce trivial or
-   contradictory items. Study the issues raised to see if the spec needs
+2. Ask the LLM to subdivide the plan into tasks sized for an agent, then employ
+   subagents to carry out each task.
+3. After an LLM implementation, repeatedly ask the LLM to review its work,
+   starting a new session with each repetition
+   (see <xref ref="cc-Eulg3z82r1"></xref> item 2), until reviews produce trivial
+   or contradictory items. Study the issues raised to see if the spec needs
    revision, or if these issues are relevant only to the implementation.
-3. If an implementation is unsatisfactory, or you made large changes to the spec
+4. If an implementation is unsatisfactory, or you made large changes to the spec
    that produced a code mess, simply throw away the code and have the LLM
    regenerate it from your spec.
-4. Ask the LLM about portions of the code that you don't understand. Make sure
+5. Ask the LLM about portions of the code that you don't understand. Make sure
    the overall flow of what the LLM implemented makes sense.
-5. Update the approach in your spec as you learn what works (and doesn't work)
+6. Update the approach in your spec as you learn what works (and doesn't work)
    through the implementation process.
-6. Document, in the code or spec, any code that took significant development or
+7. Document, in the code or spec, any code that took significant development or
    debugging time, or that is difficult to understand.
 
 Testing
 -------
 
 1. Verify that the LLM implements the test cases you defined (see the
-   [spec template](spec-template.md)'s Verification and testing section) and
+   [spec template](spec_template.md)'s Verification and testing section) and
    runs all existing tests before reporting completion (see
    <xref ref="cc-7ipR0Ogk0G"></xref> item 2).
 2. Ensure that the LLM didn't weaken, skip, or rewrite tests to make them pass.

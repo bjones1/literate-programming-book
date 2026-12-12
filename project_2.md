@@ -15,7 +15,7 @@ Submit the following in a pull request to the instructor's fork of the assigned
 repo. Each team member must author at least one commit from their own GitHub
 account.
 
-1. (70 points) An additional section added to the existing specification, or a
+1. (60 points) An additional section added to the existing specification, or a
    newly-created specification, detailing the strategy for your assigned
    project. Review **only your section** repeatedly with an LLM until it
    produces a limited number of relevant findings. Avoid letting the LLM make
@@ -32,7 +32,7 @@ account.
    2. (5 points) Summarized LLM output from the following prompt: "Verify that
       you can build and run the project in the current git repo."
 
-   3. (10 points) Create a
+   3. (15 points) Create a
       [table](https://github.github.com/gfm/#tables-extension-) which provides
       the review round, number of findings, and a 1-sentence summary of major
       changes in each round of the review process. For example:
@@ -45,7 +45,7 @@ account.
       | 4     | 8        | `str` subclass wording; soft hyphen; marks around apostrophe and hyphen; NFC mark reordering; complexity claim removed                                                                           |
       | 5     | 7        | Rule 2 prose fixed (it contradicted its own grammar); numeric ideographs are letters; surrogates; `ß`/`ss`; zero-width joiner; return types                                                      |
 
-   4. (10 points) The last review your LLM performed, the prompt you used, and
+   4. (15 points) The last review your LLM performed, the prompt you used, and
       the specific LLM you used. For example: "Prompting Claude Opus 5.5, extra
       high effort, with `Review the section named "Task lists" in spec.md,
       writing findings to review.md` produced the following output;

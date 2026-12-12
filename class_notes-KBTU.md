@@ -1,6 +1,23 @@
 KBTU class notes
 ================
 
+Week 13 - Saturday, 2026-Dec-12
+-------------------------------
+
+1. Attendance is taken online during the first 10 minutes of each class session.
+   Mark yourself as present! <strong>Attendance requires participation.</strong>
+2. Grades posted for project 2 final submission.
+3. Questions? Message me on Teams / meet on Teams.
+4. <xref ref="cc-0Rmb4CE_kG"></xref>.
+5. [Spec template](spec_template.md) and updated <xref ref="cc--AgC5ADOps"></xref>.
+6. Articles 
+   1. [AI’s ‘Three Mile Island’ Is Coming in 2027](https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23)
+   2. [OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models](https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b)
+   3. Crytography concerns:
+      [A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html),
+      [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography),
+      [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+
 Week 12 - Saturday, 2026-Dec-05
 -------------------------------
 
@@ -16,7 +33,7 @@ Week 12 - Saturday, 2026-Dec-05
 6. Design notes (see <xref ref="cc--AgC5ADOps"></xref>)
    1. <xref ref="cc-7ipR0Ogk0G"></xref>
    2. <xref ref="cc-1VMjRgy6lh"></xref>
-   3. Important of tests
+   3. Importance of tests
    4. [V model of software development](https://en.wikipedia.org/wiki/V-model_(software_development))
 
 Week 11 - Saturday, 2026-Nov-28

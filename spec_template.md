@@ -93,6 +93,11 @@ the module exposes.
 If necessary, state what items are specifically out of scope or otherwise
 excluded from this specification.
 
+### Alternatives considered
+
+If necessary, state what alternatives were considered and why these were
+rejected.
+
 ### Future work
 
 If necessary, list requirements deferred to a later version.
